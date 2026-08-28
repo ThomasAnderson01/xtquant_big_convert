@@ -3177,6 +3177,7 @@ class BigQmtXtTrader:
             traded_at=str(item.get("traded_at") or ""),
             strategy_name=str(item.get("strategy_name") or ""),
             order_remark=str(item.get("user_order_id") or item.get("remark") or ""),
+            commission=_safe_float(item.get("commission"), 0.0),   # 手续费 (J20)
         )
 
 
